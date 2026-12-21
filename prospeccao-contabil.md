@@ -312,6 +312,7 @@ Formato sugerido (também pode virar `contatos.csv`):
 - **21/12, sessão 2:** IDs 1–10 conferidos no Google Maps (+ site de Melos). Todos existem e têm ficha; telefones da base confirmados em 1, 2, 6, 7, 8, 10; divergentes em 3, 4, 5, 9 (ver `contatos.csv`). CNPJ consultado (via cnpj.biz/Serasa): 1, 2, 4, 9, 10 ativos; **7 (Consil) INAPTA → não contatar**. Instagram/LinkedIn não vistos. Top 5 e mensagens em `mensagens-lote1.md`. Próximo: enviar top 5 e pesquisar lote 2 (IDs 11–20).
 - **21/12, sessão 2 (lote 2, IDs 11–20):** pesquisados no Maps; CNPJ ativo em 11, 12, 14 (13, 19, 20 pendentes). Top 5 em `mensagens-lote2.md`. 15–18 com telefone divergente/baixa atividade. Próximo: lote 3 (IDs 21–30).
 - **21/12, sessão 2 (lote 3, IDs 21–30):** Maps feito; CNPJ ativo em 21, 22, 30. ID 24 fechado (descartado); 23 e 25 não confirmados (pular). Poucos ganchos neste lote. Ver `mensagens-lote3.md`. Próximo: lote 4 (IDs 31–40) ou enviar os 15 já prontos.
+- **21/12, lotes 4–5 (IDs 31–50) + 3 candidatos:** pesquisados no Maps; CNPJ conferido nos principais. **Base completa em `contatos-whatsapp.md` / `enviar.html` (45 contatos prontos, gerados por `gerar.py` a partir de `dados_envio.json`)**: 16 com gancho (A), 16 neutros (B), 12 a revisar (C), 1 aguardar (Conmax, recesso até 04/01). Descartados: 7 (Consil inapta), 23, 24, 25, 29, 31, 34. NADA enviado ainda.
 - **Vendas fechadas:** 0 / 4
 - **Recebido:** R$ 0 / R$ 1.000
 
