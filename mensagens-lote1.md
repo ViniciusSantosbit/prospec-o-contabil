@@ -1,14 +1,14 @@
 # Lote 1 — Top 5 com mensagem pronta (rascunhos, revisar antes de enviar)
 
-Pendência geral: CNPJ (situação Ativa) ainda NÃO foi consultado; faça rápido em cnpja.com antes de enviar. Instagram/LinkedIn não foram vistos. Nenhuma mensagem foi enviada.
+CNPJ consultado via buscas (cnpj.biz/Serasa/Jusbrasil): Contty, Escrita Digital, Melos, SAM e Horizontes ATIVOS. **Consil (ID 7) está INAPTA** (cnpj.biz, 15/05/2026) → removida do top 5. Dados não conferidos direto na Receita; confirme se quiser certeza. Instagram/LinkedIn não foram vistos. Nenhuma mensagem foi enviada.
 
 ## 1. Contty (ID 2) — WhatsApp (71) 98822-1010 — pontuação est. 65
 Gancho: post recente na ficha Maps sobre planejamento 2027 e indicadores.
 > Olá, bom dia! Sou o Vinicius, desenvolvedor focado em organização de dados para escritórios contábeis. Vi o conteúdo de vocês sobre planejamento 2027 e indicadores como fluxo de caixa e margem. Uma pergunta rápida: hoje vocês controlam alguma rotina (clientes, pendências, prazos, honorários) em planilha que dá mais trabalho do que deveria?
 
-## 2. Consil (ID 7) — WhatsApp (71) 99102-2576 — pontuação est. 65
-Gancho: serviços de abertura de CNPJ, folha e contabilidade mensal para profissionais liberais.
-> Olá, bom dia! Sou o Vinicius, desenvolvedor focado em organização de dados para escritórios contábeis. Vi que vocês atendem profissionais liberais com abertura de CNPJ, folha e contabilidade mensal. Uma pergunta rápida: como vocês acompanham o andamento de cada abertura e quais clientes já mandaram os documentos do mês? Isso passa por planilha?
+## 2. Horizontes (ID 9) — Tel. (75) 3226-2116 (confirmar WhatsApp) — pontuação est. 50
+CNPJ Ativo (12.298.990/0001-75). Área de atuação NÃO confirmada → versão neutra (sem gancho). Fecha 12h–14h.
+> Olá, bom dia! Sou o Vinicius, desenvolvedor focado em organização de dados para escritórios contábeis. Trabalho com escritórios de pequeno porte e costumo encontrar os mesmos gargalos em planilhas de controle. Uma pergunta rápida: hoje vocês controlam alguma rotina (clientes, pendências, prazos, honorários) em planilha que dá mais trabalho do que deveria?
 
 ## 3. SAM (ID 10) — Tel. fixo (75) 3603-8530 (confirmar WhatsApp) — pontuação est. 60
 Gancho: contabilidade consultiva, clientes até de outros estados (avaliação recente).

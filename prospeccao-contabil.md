@@ -309,7 +309,7 @@ Formato sugerido (também pode virar `contatos.csv`):
 ## 9. Status atual
 
 - **21/12, manhã:** lote 1 (IDs 1–10) pesquisado só por busca web, nenhum confirmado.
-- **21/12, sessão 2:** IDs 1–10 conferidos no Google Maps (+ site de Melos). Todos existem e têm ficha; telefones da base confirmados em 1, 2, 6, 7, 8, 10; divergentes em 3, 4, 5, 9 (ver `contatos.csv`). **CNPJ ainda não consultado** e Instagram/LinkedIn não vistos. Top 5 e mensagens em `mensagens-lote1.md`. Próximo: consultar CNPJ dos top 5, enviar, e pesquisar lote 2 (IDs 11–20).
+- **21/12, sessão 2:** IDs 1–10 conferidos no Google Maps (+ site de Melos). Todos existem e têm ficha; telefones da base confirmados em 1, 2, 6, 7, 8, 10; divergentes em 3, 4, 5, 9 (ver `contatos.csv`). CNPJ consultado (via cnpj.biz/Serasa): 1, 2, 4, 9, 10 ativos; **7 (Consil) INAPTA → não contatar**. Instagram/LinkedIn não vistos. Top 5 e mensagens em `mensagens-lote1.md`. Próximo: enviar top 5 e pesquisar lote 2 (IDs 11–20).
 - **Vendas fechadas:** 0 / 4
 - **Recebido:** R$ 0 / R$ 1.000
 
